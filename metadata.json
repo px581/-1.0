@@ -1,0 +1,7 @@
+{
+  "name": "情绪气泡 (MoodBubble)",
+  "description": "一款深植心理学逻辑的职场情绪宣泄与治愈应用。通过物理引擎模拟气泡宣泄过程，结合AI生成深度共情的文字与治愈系插画，帮助职场人化解精神内耗。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
